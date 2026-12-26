@@ -1,14 +1,14 @@
 # Model Generator
 
-[![PyPI](https://img.shields.io/pypi/v/model-generator-kit.svg)](https://pypi.org/project/model-generator-kit/)
-[![CI](https://github.com/nuncaeslupus/model-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/nuncaeslupus/model-generator/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+**Generate a FastAPI backend from JSON model specs, once, then own the code.**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nuncaeslupus/model-generator/main/docs/hero.png" width="100%" alt="model-generator: a JSON model spec, run once through model-gen, writes the SQLAlchemy models, Pydantic schemas, FastAPI routes, pytest contract tests and Alembic migrations of a backend">
 </p>
 
-**Generate a FastAPI backend from JSON model specs, once, then own the code.**
+[![PyPI](https://img.shields.io/pypi/v/model-generator-kit.svg)](https://pypi.org/project/model-generator-kit/)
+[![CI](https://github.com/nuncaeslupus/model-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/nuncaeslupus/model-generator/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Every new API backend starts with the same boilerplate: ORM models, request and
 response schemas, CRUD routes, tests and migrations, all kept consistent by hand.
